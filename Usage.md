@@ -6,6 +6,10 @@ A few prerequisites are required to use the script to the fullest.
 * Selenium Python
 * ChromeDriver
 
+There are two (2) options that are always required for the script to execute:
+ChromeDriver
+OKTA URL
+
 ### Example Usage
 
 This will run script in single-mode. This targets a single username and password.
@@ -16,6 +20,21 @@ python okta-mfa-check.py -u username -p password -d ./chromedriver -x "https://e
 This will run script in multi-mode. This targets a username file and password file. Each username in the file must match a line in password file. Examples have been uploaded.
 ```
 python okta-mfa-check.py -P userfile -P passwordfile -d ./chromedriver -x "https://example.okta.com"
+```
+
+Set time delay option to 15 seconds with multi-mode to help increase success of script.
+```
+python okta-mfa-check.py -P userfile -P passwordfile -d ./chromedriver -x "https://example.okta.com" -t 15
+```
+
+Set proxy for Selenium with single-mode option
+```
+python okta-mfa-check.py -u username -p password -d ./chromedriver -x "https://example.okta.com" --proxy 11.456.448.110:8080
+```
+
+Set custom log file
+```
+python okta-mfa-check.py -u username -p password -d ./chromedriver -x "https://example.okta.com" -o stigscorp.log
 ```
 
 Help Message
