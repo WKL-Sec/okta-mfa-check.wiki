@@ -7,8 +7,8 @@ A few prerequisites are required to use the script to the fullest.
 * ChromeDriver
 
 There are two (2) options that are always required for the script to execute:
-ChromeDriver
-OKTA URL
+* ChromeDriver
+* OKTA URL
 
 ### Example Usage
 
