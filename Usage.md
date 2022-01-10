@@ -57,4 +57,10 @@ optional arguments:
   -t [TIMEDELAY], --timedelay [TIMEDELAY]
                         Set time delay for OKTA /user/settings/account page to load. Default is 7 seconds
   --proxy PROXY         Set proxy server for selenium. Ex: 11.456.448.110:8080
+  --usernamefield USERNAMEFIELD
+                        Set username ID HTML field for Selenium. Only use if target OKTA page is not using ID: okta-signin-username
+  --passwordfield PASSWORDFIELD
+                        Set password ID HTML field for Selenium. Only use if target OKTA page is not using ID: okta-signin-password
+  --submitfield SUBMITFIELD
+                        Set Selenium to find the submit field by searching for 'Sign In' value. Only use if target OKTA page is not using ID: okta-signin-submit
 ```
