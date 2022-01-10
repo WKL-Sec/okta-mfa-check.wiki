@@ -41,7 +41,7 @@ Set custom username and password fields for OKTA login page. We also set submitf
 ```
 python kent-okta-mfa-check.py -u bjones@stigscorp.com -p Winter2022 -d ./chromedriver -x "https://stigscorp.okta.com" --usernamefield input28 --passwordfield input36 --submitfield true -t 4
 ```
-![image](../media/okta-mfa-check01.png?raw=true)
+![image](https://github.com/WKL-Sec/okta-mfa-check/blob/media/okta-mfa-check01.png)
 
 Help Message
 ```
