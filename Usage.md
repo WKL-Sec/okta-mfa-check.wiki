@@ -37,7 +37,7 @@ Set custom log file
 python okta-mfa-check.py -u username -p password -d ./chromedriver -x "https://example.okta.com" -o stigscorp.log
 ```
 
-Set custom username and password fields for OKTA login page
+Set custom username and password fields for OKTA login page. We also set submitfield to true which searchs for the "SignIn" buttom
 ```
 python kent-okta-mfa-check.py -u bjones@stigscorp.com -p Winter2022 -d ./chromedriver -x "https://stigscorp.okta.com" --usernamefield input28 --passwordfield input36 --submitfield true -t 4
 ```
